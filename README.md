@@ -12,7 +12,8 @@ SmartLab Guardian is an embedded-based laboratory security and automation system
 - To implement external interrupts for RTC configuration and emergency shutdown.
 - To improve laboratory safety, access management, and energy conservation.
  # Block Diagram
-  ![SmartLab Guardian Block Diagram](blockdiagram.jpeg)
+
+ 
 #  🧰 Hardware Requirements
 | Component | Purpose |
 |-----------|---------|
