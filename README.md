@@ -133,9 +133,9 @@ Two external interrupts, EINT0 and EINT1, are configured in the LPC2148 to perfo
 # 2. Password success
 ![Password Authentication Successful](password%20success.jpeg)
 # 3. Welcome to lab
-
+![Welcome to Lab](welcome%20to%20lab.jpeg)
 # 4. Access approved
-
+![Access](access.jpeg)
 # 5.Live RTC
 ![Live RTC Display](live%20rtc.jpeg)
 # 6.Lab access
