@@ -140,21 +140,21 @@ Two external interrupts, EINT0 and EINT1, are configured in the LPC2148 to perfo
 ![RTC Live](rtc%20live.jpeg)
 # 6.Lab access
 ![Lab Access](lab%20access.jpeg)
-# Emergency
+# 7.Emergency
 ![Emergency](emergency.jpeg)
-# RTC
+# 8.RTC
 ![RTC Edit](rtc%20edit.jpeg)
 
 ![RTC Edit 1](rtc%20edit%201.jpeg)
 
 ![RTC Edit 2](rtc%20edit2.jpeg)
-# RTC Start Time
+# 9.RTC Start Time
 ![Start HR](start%20hr.jpeg)
 
 ![Start Min](start%20min.jpeg)
 
 ![Start Sec](start%20sec.jpeg)
-# RTC End Time
+# 10.RTC End Time
 ![End HR](end%20hr.jpeg)
 
 ![End Min](end%20min.jpeg)
