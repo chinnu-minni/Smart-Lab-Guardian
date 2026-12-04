@@ -128,17 +128,17 @@ Two external interrupts, EINT0 and EINT1, are configured in the LPC2148 to perfo
 - If no valid command is available, the system continues its normal RTC monitoring operation.
 - This continuous monitoring process combines scheduled access, wireless equipment control, RTC modification, and emergency protection within a single embedded platform.
 # Project output
-1. Password Fail
+# 1. Password Fail
 ![Password Authentication](password.jpeg)
-2. Password success
+# 2. Password success
 ![Password Authentication Successful](password%20success.jpeg)
-3. Welcome to lab
+# 3. Welcome to lab
 ![Welcome to Lab](welcomt%20to%20lab.jpeg)
-4. Access approved
+# 4. Access approved
 ![Access Approved](access%20approved.jpeg)
-5.Live RTC
+# 5.Live RTC
 ![Live RTC Display](live%20rtc.jpeg)
-6.Lab access
+# 6.Lab access
 ![Lab Access](lab%20access.jpeg)
 # ✨ Key Features
 - Secure laboratory entry using password authentication.
