@@ -140,6 +140,15 @@ Two external interrupts, EINT0 and EINT1, are configured in the LPC2148 to perfo
 ![RTC Live](rtc%20live.jpeg)
 # 6.Lab access
 ![Lab Access](lab%20access.jpeg)
+# Emergency
+![Emergency](emergency.jpeg)
+# RTC
+![RTC Edit](rtc%20edit.jpeg)
+
+![RTC Edit 1](rtc%20edit%201.jpeg)
+
+![RTC Edit 2](rtc%20edit2.jpeg)
+#
 # ✨ Key Features
 - Secure laboratory entry using password authentication.
 - Automatic laboratory scheduling through RTC.
