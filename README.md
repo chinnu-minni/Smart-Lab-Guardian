@@ -11,7 +11,8 @@ SmartLab Guardian is an embedded-based laboratory security and automation system
 - To display authentication information, system conditions, and alerts on an LCD.
 - To implement external interrupts for RTC configuration and emergency shutdown.
 - To improve laboratory safety, access management, and energy conservation.
-- 
+ # Block Diagram
+  ![SmartLab Guardian Block Diagram](blockdiagram.jpeg)
 #  🧰 Hardware Requirements
 | Component | Purpose |
 |-----------|---------|
@@ -49,7 +50,7 @@ SmartLab Guardian is an embedded-based laboratory security and automation system
 
 #  🏗️ Project Flow Chart
 The LPC2148 microcontroller serves as the central processing unit, receiving inputs from the keypad, IR receiver, and external switches while controlling the LCD, LEDs, buzzer, and connected devices. The flowchart explains the complete sequence of operations, starting from password verification and continuing through RTC scheduling, remote control, and emergency handling.
-
+![SmartLab Guardian Flowchart](flowchart.jpeg)
 #  🔄 Working Principle
 
 #  🔑 1. Password Authentication Using 4×4 Keypad
@@ -126,7 +127,13 @@ Two external interrupts, EINT0 and EINT1, are configured in the LPC2148 to perfo
 - When a valid RC5 command is received, the corresponding device operation is performed.
 - If no valid command is available, the system continues its normal RTC monitoring operation.
 - This continuous monitoring process combines scheduled access, wireless equipment control, RTC modification, and emergency protection within a single embedded platform.
-
+# Project output 
+![Password Authentication](password.jpeg)
+![Password Authentication Successful](password%20success.jpeg)
+![Welcome to Lab](welcomt%20to%20lab.jpeg)
+![Access Approved](access%20approved.jpeg)
+![Live RTC Display](live%20rtc.jpeg)
+![Lab Access](lab%20access.jpeg)
 # ✨ Key Features
 - Secure laboratory entry using password authentication.
 - Automatic laboratory scheduling through RTC.
