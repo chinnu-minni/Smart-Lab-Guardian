@@ -148,7 +148,10 @@ Two external interrupts, EINT0 and EINT1, are configured in the LPC2148 to perfo
 ![RTC Edit 1](rtc%20edit%201.jpeg)
 
 ![RTC Edit 2](rtc%20edit2.jpeg)
-#
+# RTC Start Time
+![Start HR](start%20hr.jpeg)
+![Start Min](start%20min.jpeg)
+![Start Sec](start%20sec.jpeg)
 # ✨ Key Features
 - Secure laboratory entry using password authentication.
 - Automatic laboratory scheduling through RTC.
