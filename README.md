@@ -129,43 +129,44 @@ Two external interrupts, EINT0 and EINT1, are configured in the LPC2148 to perfo
 - This continuous monitoring process combines scheduled access, wireless equipment control, RTC modification, and emergency protection within a single embedded platform.
 # Project output
 # 1. Password Fail
-![Password Authentication](password.jpeg)
+<img src="password.jpeg" width="500">
 # 2. Password success
-![Password Authentication Successful](password%20success.jpeg)
+<img src="password%20success.jpeg" width="500">
 # 3. Welcome to lab
-![Welcome to Lab](welcome%20to%20lab.jpeg)
+<img src="welcome%20to%20lab.jpeg" width="500">
 # 4. Access approved
-![Access](access.jpeg)
+<img src="access.jpeg" width="500">
 # 5.Live RTC
-![RTC Live](rtc%20live.jpeg)
+<img src="rtc%20live.jpeg" width="500">
 # 6.Lab access
-![Lab Access](lab%20access.jpeg)
+<img src="lab%20access.jpeg" width="500">
 # 7.Emergency
-![Emergency](emergency.jpeg)
+<img src="emergency.jpeg" width="500">
 # 8.RTC
-![RTC Edit](rtc%20edit.jpeg)
+<img src="rtc%20edit.jpeg" width="500">
 
-![RTC Edit 1](rtc%20edit%201.jpeg)
+<img src="rtc%20edit%201.jpeg" width="500">
 
-![RTC Edit 2](rtc%20edit2.jpeg)
+<img src="rtc%20edit2.jpeg" width="500">
 # 9.RTC Start Time
-![Start HR](start%20hr.jpeg)
+<img src="start%20hr.jpeg" width="500">
 
-![Start Min](start%20min.jpeg)
+<img src="start%20min.jpeg" width="500">
 
-![Start Sec](start%20sec.jpeg)
+<img src="start%20sec.jpeg" width="500">
 # 10.RTC End Time
-![End HR](end%20hr.jpeg)
+<img src="end%20hr.jpeg" width="500">
 
-![End Min](end%20min.jpeg)
+<img src="end%20min.jpeg" width="500">
 
-![End Sec](end%20sec.jpeg)
+<img src="end%20sec.jpeg" width="500">
 # 11. Devices
-![Device](device.jpeg)
+<img src="device.jpeg" width="500">
 
-![Device 1](device1.jpeg)
+<img src="device1.jpeg" width="500">
 
-![Device 2](device2.jpeg)
+<img src="device2.jpeg" width="500">
+
 # ✨ Key Features
 - Secure laboratory entry using password authentication.
 - Automatic laboratory scheduling through RTC.
