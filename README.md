@@ -143,7 +143,7 @@ Two external interrupts, EINT0 and EINT1, are configured in the LPC2148 to perfo
 # 7.Emergency
 <img src="emergency.jpeg" width="500">
 # 8.RTC
-<img src="rtc%20edit.jpeg" width="500">
+<img src="rtc.jpeg" width="500">
 
 <img src="rtc%20edit%201.jpeg" width="500">
 
