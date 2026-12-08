@@ -135,7 +135,7 @@ Two external interrupts, EINT0 and EINT1, are configured in the LPC2148 to perfo
 # 3. Welcome to lab
 <img src="welcome.jpeg" width="500">
 # 4. Access approved
-<img src="access.jpeg" width="500">
+<img src="access approve.jpeg" width="500">
 # 5.Live RTC
 <img src="rtc%20live.jpeg" width="500">
 # 6.Lab access
