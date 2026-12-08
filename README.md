@@ -1,6 +1,6 @@
 # 🔐Smart-Lab-Guardian
 SmartLab Guardian is an LPC2148-based embedded system that provides secure laboratory access using keypad authentication, RTC-based scheduling, IR remote control, and interrupt-driven emergency shutdown. Developed using Embedded C to enhance laboratory safety, security, and automation.
-
+![Smart Lab](smart%20lab.png)
 # 📌Project Overview
 SmartLab Guardian is an embedded-based laboratory security and automation system developed with the LPC2148 ARM7 microcontroller. The main purpose of this project is to enhance laboratory security, automate electrical equipment control, minimize unnecessary power consumption, and improve safety during emergency situations. The system combines password authentication through a keypad, time-based scheduling using a Real-Time Clock (RTC), wireless control through an infrared remote, LCD-based monitoring, and external interrupt mechanisms into one integrated platform.
 
