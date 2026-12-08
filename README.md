@@ -13,6 +13,7 @@ SmartLab Guardian is an embedded-based laboratory security and automation system
 - To improve laboratory safety, access management, and energy conservation.
  # Block Diagram
 <img src="block%20diagrams.jpeg" width="500">
+
 #  🧰 Hardware Requirements
 
 | Component | Purpose |
