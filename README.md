@@ -14,6 +14,7 @@ SmartLab Guardian is an embedded-based laboratory security and automation system
  # Block Diagram
 <img src="block%20diagrams.jpeg" width="500">
 #  🧰 Hardware Requirements
+
 | Component | Purpose |
 |---|---|
 | LPC2148 (ARM7) | Main microcontroller |
