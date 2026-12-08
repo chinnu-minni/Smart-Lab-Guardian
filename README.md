@@ -15,17 +15,17 @@ SmartLab Guardian is an embedded-based laboratory security and automation system
 <img src="block%20diagrams.jpeg" width="500">
 #  🧰 Hardware Requirements
 | Component | Purpose |
-|-----------|---------|
-| LPC2148 (ARM7) | Acts as the main controller of the system. |
-| 16×2 LCD | Displays messages, time, and system information. |
-| 4×4 Keypad | Used for password entry and user interaction. |
-| RTC | Maintains real-time date and time for scheduling. |
-| TSOP1738 | Detects incoming infrared signals. |
-| TV Remote | Provides wireless equipment control. |
-| LEDs | Indicates the operating condition of devices. |
-| Buzzer | Generates sound alerts during emergency conditions. |
-| Switches | Used for emergency operations and RTC settings. |
-| Relay Drivers | Control the switching of connected equipment. |
+|---|---|
+| LPC2148 (ARM7) | Main microcontroller |
+| 16×2 LCD | Displays system status and messages |
+| 4×4 Keypad | Password entry and user interaction |
+| RTC | Maintains date and time for scheduling |
+| TSOP1738 | Receives infrared signals |
+| TV Remote | Wireless supervisory control |
+| LEDs | Visual status indication |
+| Buzzer | Audio alerts |
+| Switches | Emergency operation and RTC configuration |
+| Relay Drivers | Equipment switching |
 
 #  💻 Software Requirements
 - Embedded C programming language
