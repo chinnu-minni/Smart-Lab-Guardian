@@ -81,7 +81,7 @@ The LPC2148 microcontroller serves as the central processing unit, receiving inp
 - Based on the decoded command, the controller performs the required ON/OFF operation on the connected devices.
 - Unknown or invalid commands are ignored, and the system continues its normal monitoring process.
   
-#  🔀 4. RC5 Manchester Encoding
+#  🔀 4. RC5 Manchester code
 - The RC5 communication protocol uses Manchester encoding, which is also called bi-phase encoding, to transmit binary information.
 - In this encoding technique, each bit is divided into two equal time intervals.
 - A signal transition takes place at the middle of every bit period.
